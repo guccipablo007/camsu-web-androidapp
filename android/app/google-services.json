@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "422896634514",
+    "project_id": "camsu-nov28",
+    "storage_bucket": "camsu-nov28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422896634514:android:ce91b8180b913bff4d344b",
+        "android_client_info": {
+          "package_name": "com.example.camsu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4uyMt7jN8d_JrS1AqnJP9sYs8nxWQcGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
